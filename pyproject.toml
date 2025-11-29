@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "todo_api_1764374636"
+version = "0.1.0"
+description = ""
+authors = ["E2E Test Suite <e2e@architecture-suite-test.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.0"
+uvicorn = "^0.24.0"
+pydantic = "^2.4.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+httpx = "^0.25.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
